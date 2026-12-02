@@ -15,6 +15,7 @@ Se encontrar algum bug, problema ou tiver alguma sugestão/ideia de melhoria, ab
 ## 👏 Créditos
 
 - **`/hunt for PokeIdle`**: **made by Liang** — criador original do motor de cálculo, interface do `/hunt`, verificação de Prey e painel Shiny WishList (o botão **Apoie o dev!** com QR Code/Pix original do Liang foi mantido intacto na extensão).
+- **AutoHunt (Zennex)**: **made by Zennex** — algumas referências do AutoHunt do Zennex foram utilizadas para entender a mecânica do teleporte e decidir implementar esta extensão integrada ao `/hunt`.
 - **Auto TP**: **made by: Shaz** — módulo de teleporte automático integrado à interface do `/hunt`.
 
 ---
