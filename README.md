@@ -33,12 +33,20 @@ Se encontrar algum bug, problema ou tiver alguma sugestão/ideia de melhoria, ab
 
 ---
 
+## ⬇️ Download Direto
+
+Baixe a versão pronta para instalar no navegador na aba **[Releases](https://github.com/LucasY4N/pokeidle-hunt-autotp/releases/latest)** ou clique diretamente abaixo:
+
+- **[Baixar `pokeidle-hunt-autotp-v1.0.24.zip`](https://github.com/LucasY4N/pokeidle-hunt-autotp/releases/latest/download/pokeidle-hunt-autotp-v1.0.24.zip)**
+
+---
+
 ## 📦 Como Instalar no Navegador (Chrome / Edge / Opera / Brave)
 
-1. Baixe ou clone este repositório.
+1. Baixe e extraia o arquivo `.zip` acima (ou clone este repositório).
 2. Abra seu navegador e acesse `chrome://extensions/`.
 3. No canto superior direito, ative o **"Modo do desenvolvedor"**.
 4. Clique em **"Carregar sem compactação"** (*Load unpacked*).
-5. Selecione a pasta `pokeidle-hunt-autotp`.
+5. Selecione a pasta extraída da extensão (onde está o `manifest.json`).
 6. Acesse ou recarregue o jogo em [https://pokeidle.io/](https://pokeidle.io/).
 7. O botão **/hunt** aparecerá acima do seu Pokémon no painel **"Em campo"**.
