@@ -1,6 +1,14 @@
 # /hunt for PokeIdle + Auto TP
 
+> **Feito por um fã de PokeIdle!**
+
 Extensão para **PokeIdle** que calcula as melhores hunts em tempo real (**XP/h**, **Ouro/h**, **Shiny/h** e **Fragmento/h**) usando os dados do próprio jogo, com **Auto TP** inteligente integrado para teleportar automaticamente para a melhor rota.
+
+---
+
+## 🐛 Problemas ou Ideias?
+
+Se encontrar algum bug, problema ou tiver alguma sugestão/ideia de melhoria, abra uma issue na aba **[Issues](https://github.com/LucasY4N/pokeidle-hunt-autotp/issues)** deste repositório!
 
 ---
 
